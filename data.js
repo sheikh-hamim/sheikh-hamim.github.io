@@ -22,11 +22,11 @@ window.PORTFOLIO_DATA = {
       { name: "English", level: "Working proficiency (academic & research)" }
     ],
     assets: {
-      portrait: "artifacts/file_generation/ttl=63d/intermediate/assets/portrait.jpg",
-      kaptaiHero: "artifacts/file_generation/ttl=63d/intermediate/assets/kaptai_hero.jpg",
-      swissPlate: "artifacts/file_generation/ttl=63d/intermediate/assets/swiss_plate.jpg",
-      fisheriesPlate: "artifacts/file_generation/ttl=63d/intermediate/assets/fisheries_plate.jpg",
-      microplasticPlate: "artifacts/file_generation/ttl=63d/intermediate/assets/microplastic_plate.jpg",
+      portrait: "assets/portrait.jpg",
+      kaptaiHero: "assets/kaptai_hero.jpg",
+      swissPlate: "assets/swiss_plate.jpg",
+      fisheriesPlate: "assets/fisheries_plate.jpg",
+      microplasticPlate: "assets/microplastic_plate.jpg",
       cvPdf: "user_uploaded_files/ttl=63d/user_uploaded/Sheikh_Hamim_CV.pdf"
     }
   },
